@@ -1,0 +1,112 @@
+<!-- TODO: TODO Editor: Trang giới thiệu Bài 1
+Yêu cầu: Tự gõ file index.html tổng hợp Bài 1: có DOCTYPE, html lang vi, head/meta/title, header, nav, main, section, img có alt, ul/li, table, form có label/name và footer.
+Gợi ý: Dùng một trang HTML nhỏ nhưng đủ nhóm thẻ quan trọng của Bài 1.
+Không dán code vào editor chính. Hãy tự gõ, sau đó copy sang editor online để chạy thử. -->
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO Bài 1 HTML</title>
+</head>
+<body>
+<header>
+    <h1>Học Lập Trình Web Từ Cơ Bản</h1>
+    <p>Trang tổng hợp kiến thức cốt lõi về HTML5</p>
+    
+    <nav>
+      <ul>
+        <li><a href="#tong-quan">Tổng Quan</a></li>
+        <li><a href="#loi-ich">Lợi Ích</a></li>
+        <li><a href="#lo-trinh">Lộ Trình Học</a></li>
+        <li><a href="#dang-ky">Đăng Ký Tư Vấn</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+    
+    <section id="tong-quan">
+      <h2>1. Tổng quan về ngôn ngữ HTML</h2>
+      <p>HTML (HyperText Markup Language) là ngôn ngữ định dạng siêu văn bản, đóng vai trò làm khung xương vững chắc cho mọi trang web trên Internet.</p>
+      <img src="https://placehold.co/600x300?text=HTML5+Semantic+Tags" alt="Sơ đồ minh họa các thẻ ngữ nghĩa trong HTML5">
+    </section>
+
+    <section id="loi-ich">
+      <h2>2. Tại sao nên học HTML đầu tiên?</h2>
+      <p>Dưới đây là những lý do cốt lõi bạn cần bắt đầu với HTML:</p>
+      <ul>
+        <li>Dễ tiếp cận, trực quan và không cần tư duy logic quá phức tạp khi bắt đầu.</li>
+        <li>Là nền tảng bắt buộc trước khi chuyển sang học CSS và JavaScript.</li>
+        <li>Giúp tối ưu hóa cấu trúc website thân thiện với bộ máy tìm kiếm (SEO).</li>
+      </ul>
+    </section>
+
+    <section id="lo-trinh">
+      <h2>3. Lộ trình phân bổ các thẻ trong Bài 1</h2>
+      <p>Bảng tổng hợp thời gian và nội dung cần nắm vững:</p>
+      
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Giai đoạn</th>
+            <th>Nhóm thẻ mục tiêu</th>
+            <th>Yêu cầu đạt được</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Phần 1</td>
+            <td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code></td>
+            <td>Hiểu và dựng được khung xương, bố cục chuẩn của website.</td>
+          </tr>
+          <tr>
+            <td>Phần 2</td>
+            <td><code>&lt;img&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;li&gt;</code>, <code>&lt;table&gt;</code></td>
+            <td>Hiển thị nội dung đa phương tiện, danh sách và bảng biểu thông tin.</td>
+          </tr>
+          <tr>
+            <td>Phần 3</td>
+            <td><code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code></td>
+            <td>Tạo khu vực tương tác để thu thập dữ liệu từ người dùng.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <section id="dang-ky">
+    <h2>4. Nhận tài liệu học tập miễn phí</h2>
+    <p>Để lại thông tin dưới đây, hệ thống sẽ tự động gửi bộ source code mẫu qua email cho bạn.</p>
+    
+    <form action="#" method="POST">
+      <div>
+        <label for="username">Họ và tên:</label>
+        <input type="text" id="username" name="fullname" placeholder="Nhập tên của bạn..." required>
+      </div>
+      <br>
+      <div>
+        <label for="useremail">Địa chỉ Email:</label>
+        <input type="email" id="useremail" name="email" placeholder="viethung@example.com" required>
+      </div>
+      <br>
+      <div>
+        <button type="submit">Gửi thông tin đăng ký</button>
+      </div>
+    </form>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>© 2026 Trang giới thiệu Bài 1 - Được hoàn thiện bởi Học viên khóa Web Frontend.</p>
+    <p>Liên hệ hỗ trợ kỹ thuật: support@laptrinhweb.edu.vn</p>
+  </footer>
+</body>
+</html>
